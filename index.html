@@ -1,5 +1,56 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard Absensi FCPGROUP</title><style>
 :root{--navy:#17263f;--blue:#3568df;--bg:#f3f6fb;--muted:#718096;--line:#e7ecf3;--green:#15966b;--red:#d94d5b;--amber:#bd8428}*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:Inter,Segoe UI,Arial,sans-serif;color:#243148}header{background:linear-gradient(115deg,#14233b,#294b7d);color:#fff;padding:26px max(20px,calc((100% - 1400px)/2))}header h1{font-size:25px;margin:0 0 7px}header p{font-size:13px;color:#c9d5e7;margin:0}.meta{font-size:11px;color:#dce5f2;margin-top:12px}main{max-width:1400px;margin:22px auto;padding:0 20px 38px}.filters,.card{background:white;border:1px solid var(--line);border-radius:14px;box-shadow:0 4px 16px #1b31500a}.filters{padding:15px;display:flex;gap:12px;align-items:end;flex-wrap:wrap}.field{display:flex;flex-direction:column;gap:6px;flex:1;min-width:145px}.field label{font-size:10px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:750}input,select{height:40px;border:1px solid #dce3ed;border-radius:8px;padding:0 10px;color:#27364e;background:white;font-size:13px}button{height:40px;border:0;border-radius:8px;background:var(--blue);color:white;padding:0 15px;font-weight:700;cursor:pointer}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:14px 0}.card{padding:17px}.klabel{font-size:11px;color:var(--muted);font-weight:650}.knumber{font-size:28px;font-weight:800;color:var(--navy);margin:7px 0 3px}.kfoot{font-size:10px;color:var(--muted)}.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-bottom:14px}.card h2{font-size:14px;margin:0 0 5px}.hint{font-size:10px;color:var(--muted);margin-bottom:14px}.chart{height:225px;display:flex;align-items:end;gap:8px;border-bottom:1px solid var(--line);overflow-x:auto;padding:5px 2px 0}.barcol{height:100%;min-width:26px;flex:1;display:flex;flex-direction:column;justify-content:end;align-items:center;gap:5px}.bar{width:min(26px,75%);background:linear-gradient(180deg,#83a2f5,#3568df);border-radius:5px 5px 0 0;min-height:2px}.barlabel{font-size:9px;color:var(--muted);white-space:nowrap}.barval{font-size:10px;color:#53627a}.statuslist{display:grid;gap:12px;margin-top:15px}.statusrow{display:grid;grid-template-columns:120px 1fr 34px;gap:8px;align-items:center;font-size:11px}.track{height:9px;background:#eef1f6;border-radius:20px;overflow:hidden}.fill{height:100%;border-radius:20px}.tablecard{padding:0;overflow:hidden;margin-bottom:14px}.tablehead{padding:17px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.tablewrap{overflow:auto;max-height:540px}table{width:100%;border-collapse:collapse;min-width:850px;font-size:11px}th{position:sticky;top:0;background:#f7f9fc;color:#66758a;text-align:left;font-size:9px;text-transform:uppercase;letter-spacing:.05em;padding:12px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}td{padding:11px 12px;border-bottom:1px solid #edf0f5}tbody tr:hover{background:#fafbfe}.pill{display:inline-block;border-radius:18px;padding:4px 8px;font-size:9px;font-weight:750;background:#f0f2f6;color:#67758a}.ok{background:#e7f7f0;color:#12835e}.no{background:#fff0f0;color:#c53e4b}.pending{background:#fff5e5;color:#a36c18}.empty{text-align:center;padding:25px;color:var(--muted)}.branchtable{width:100%;min-width:0}.branchtable td:last-child,.branchtable th:last-child{text-align:right}.foot{font-size:10px;color:var(--muted);line-height:1.6;margin:10px 2px}@media(max-width:850px){.kpis{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}}.upload-card{margin-bottom:14px}.upload-title h2{font-size:15px;margin:0 0 5px}.upload-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.upload-controls input{height:auto;min-height:40px;padding:8px;flex:1;min-width:230px}.upload-info{font-size:11px;color:var(--muted);margin-top:10px}.upload-controls button{white-space:nowrap}@media(max-width:480px){main{padding:0 11px 25px}.kpis{gap:8px}.card{padding:13px}.knumber{font-size:23px}header{padding:22px 15px}}
+
+/* Mobile responsive improvements */
+html{width:100%;overflow-x:hidden}body{width:100%;min-width:0;overflow-x:hidden}main{width:100%;min-width:0}
+@media(max-width:600px){
+  header{padding:20px 14px}
+  header h1{font-size:21px;line-height:1.25}
+  header p{font-size:12px;line-height:1.45}
+  .meta{font-size:10px;line-height:1.45}
+  main{margin:12px auto;padding:0 10px 24px}
+  .card,.filters{border-radius:11px}
+  .filters{padding:12px;gap:9px;align-items:stretch}
+  .field{flex:1 1 100%;min-width:0;width:100%;gap:5px}
+  input,select{width:100%;min-width:0;font-size:14px}
+  .filters>button{width:100%;flex:1 1 100%}
+  .upload-card{padding:12px}
+  .upload-controls{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;width:100%}
+  .upload-controls input{width:100%;min-width:0;max-width:100%;font-size:12px}
+  .upload-controls button{width:100%;white-space:normal}
+  .upload-info{line-height:1.5}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0}
+  .kpis .card{min-width:0;padding:12px}
+  .klabel{font-size:10px;line-height:1.35}
+  .knumber{font-size:clamp(19px,6vw,24px);overflow-wrap:anywhere;margin:6px 0 3px}
+  .kfoot{font-size:9px;line-height:1.4}
+  .layout{grid-template-columns:minmax(0,1fr);gap:10px;margin-bottom:10px}
+  .layout>.card{min-width:0;padding:12px}
+  .chart{height:190px;gap:6px;max-width:100%}
+  .barcol{min-width:24px}
+  .barlabel{font-size:8px}
+  .barval{font-size:9px}
+  .statusrow{grid-template-columns:88px minmax(0,1fr) 25px;gap:6px;font-size:10px}
+  .tablecard{min-width:0}
+  .tablehead{padding:13px;align-items:flex-start}
+  .tablehead h2{font-size:13px;line-height:1.35}
+  .tablehead .hint{line-height:1.4}
+  .tablewrap{width:100%;max-width:100%;overflow-x:auto;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+  .tablewrap table{font-size:10px}
+  .tablewrap th{padding:10px 9px;font-size:8px;white-space:nowrap}
+  .tablewrap td{padding:9px;white-space:nowrap}
+  .branchtable{min-width:650px}
+  .foot{font-size:9px;line-height:1.55;padding:0 2px}
+}
+@media(max-width:380px){
+  main{padding-left:8px;padding-right:8px}
+  header{padding-left:12px;padding-right:12px}
+  .kpis{gap:6px}
+  .kpis .card{padding:10px}
+  .knumber{font-size:19px}
+  .statusrow{grid-template-columns:78px minmax(0,1fr) 22px;font-size:9px}
+}
+
 </style></head><body><header><h1>Dashboard Absensi FCPGROUP</h1><p>Rekap absensi seluruh cabang untuk monitoring manajemen</p><div class="meta" id="sourceMeta">Sumber: Laporan Absensi Excel</div></header><main>
 <section class="card upload-card">
   <div class="upload-title"><div><h2>Upload Laporan Bulanan</h2><div class="hint">Pilih file Excel absensi bulan terbaru untuk menggabungkan data ke dashboard.</div></div></div>
